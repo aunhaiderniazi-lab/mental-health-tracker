@@ -12,7 +12,7 @@ A full-stack **PHP & MySQL** wellness web application built for the **Introducti
 
 | File | Description |
 | :--- | :--- |
-| `mht.sql` | MySQL database schema creating `mht`, `users`, and `journal_entries` tables. |
+| `mht.sql` | MySQL database schema creating `mht` database, `users`, and `journal_entries` tables. |
 | `connection.php` | `mysqli` database connection configuration (`utf8mb4`). |
 | `user_register.php` | Account registration page with duplicate email checks and bcrypt password hashing. |
 | `index.php` | User login page with session initialization and validation. |
