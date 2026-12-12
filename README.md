@@ -1,29 +1,34 @@
 # Mental Health Tracker
 
-A full-stack **PHP & MySQL** wellness web application built for the **Introduction to Web Technologies** course at Foundation University School of Science and Technology (FUSST). It enables users to register securely, log daily moods on a 1–5 scale, maintain a private reflection journal with full CRUD support, and visualize emotional trends through live **Chart.js** analytics.
+A PHP + MySQL web app for logging a daily mood and keeping a private journal, with a small Chart.js dashboard. Built for the Introduction to Web Technologies course at Foundation University School of Science and Technology (FUSST).
 
-## Key Features
-* **Secure User Authentication:** Registration and login powered by PHP sessions, `password_hash()` / `password_verify()`, and `mysqli` prepared statements to prevent SQL injection.
-* **Daily Mood & Reflection CRUD:** Select from 5 mood states (*Excellent, Good, Neutral, Not Great, Difficult*), record dated journal reflections, and edit or delete past entries.
-* **Live Chart.js Wellness Analytics:** Automatically computes average mood scores, total logged check-ins, and highest-mood days alongside a 7-entry trend line chart and mood distribution doughnut chart.
-* **Maroon & Champagne Gold UI + Dark/Light Mode:** Responsive Bootstrap 5 interface styled in Maroon (`#7A1C32`) and Champagne Gold (`#D4A359`) with a persisted `localStorage` Dark/Light theme toggle.
+## What it does
 
-## Project Structure
+- Register and log in; passwords are hashed with `password_hash()` and queries use `mysqli` prepared statements
+- Pick a mood from five states: Excellent, Good, Neutral, Not Great, Difficult
+- Write a dated journal entry, then edit or delete past entries
+- Dashboard shows average mood, number of check-ins and the best day, plus a 7-entry trend line and a mood distribution doughnut chart
+- Light/dark toggle that stays set in `localStorage`
+
+## Files
 
 | File | Description |
 | :--- | :--- |
-| `mht.sql` | MySQL database schema creating `mht` database, `users`, and `journal_entries` tables. |
-| `connection.php` | `mysqli` database connection configuration (`utf8mb4`). |
-| `user_register.php` | Account registration page with duplicate email checks and bcrypt password hashing. |
-| `index.php` | User login page with session initialization and validation. |
-| `final.php` | Main authenticated dashboard with mood selector, journal CRUD, KPI metrics, and Chart.js graphs. |
-| `logout.php` | Session termination and redirect to `index.php`. |
+| `mht.sql` | Creates the `mht` database with the `users` and `journal_entries` tables |
+| `connection.php` | `mysqli` connection, `utf8mb4` |
+| `user_register.php` | Registration with a duplicate email check |
+| `index.php` | Login page |
+| `final.php` | Dashboard: mood selector, journal add/edit/delete, stats, charts |
+| `logout.php` | Ends the session and returns to `index.php` |
 
-## Local Setup (XAMPP / WAMP)
-1. Start **Apache** and **MySQL** in XAMPP Control Panel.
+## Local setup (XAMPP / WAMP)
+
+1. Start **Apache** and **MySQL**.
 2. Open `http://localhost/phpmyadmin`, go to the **SQL** tab, paste the contents of `mht.sql`, and click **Go**.
-3. Copy all `.php` files into `C:\xampp\htdocs\mht\`.
-4. Open `http://localhost/mht/user_register.php` in your browser to create an account and sign in.
+3. Copy the `.php` files into `C:\xampp\htdocs\mht\`.
+4. Open `http://localhost/mht/user_register.php`, create an account and sign in.
 
-## Disclaimer
-This application is built as an academic web engineering project for personal self-reflection and mood journaling, not medical diagnosis or treatment.
+## Notes
+
+- The page uses Bootstrap 5 with a maroon and champagne gold theme.
+- This is a course project for mood journaling and self-reflection. It is not medical advice or a diagnosis tool.
