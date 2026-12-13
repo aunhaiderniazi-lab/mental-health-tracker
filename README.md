@@ -32,3 +32,11 @@ A PHP + MySQL web app for logging a daily mood and keeping a private journal, wi
 
 - The page uses Bootstrap 5 with a maroon and champagne gold theme.
 - This is a course project for mood journaling and self-reflection. It is not medical advice or a diagnosis tool.
+
+## Author
+
+Aun Haider Niazi, BS Information Engineering Technology, Foundation University Islamabad (FUSST)
+
+## License
+
+MIT License. See [LICENSE](LICENSE).

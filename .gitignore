@@ -1,0 +1,7 @@
+# local config and logs
+.env
+*.log
+
+# OS clutter
+.DS_Store
+Thumbs.db
