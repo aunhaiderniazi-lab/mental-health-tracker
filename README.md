@@ -2,6 +2,8 @@
 
 A PHP + MySQL web app for logging a daily mood and keeping a private journal, with a small Chart.js dashboard. Built for the Introduction to Web Technologies course at Foundation University School of Science and Technology (FUSST).
 
+![Sign-in screen](docs/screenshot.png)
+
 ## What it does
 
 - Register and log in; passwords are hashed with `password_hash()` and queries use `mysqli` prepared statements
